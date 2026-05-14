@@ -1,2 +1,0 @@
-0000000000000000000000000000000000000000 0a6078e7da6d04a388a7db40659c1b7e3f596477 teataeteatae <taeicd@gmail.com> 1776398550 +0000	clone: from https://github.com/ncsu-dk-lab/MuE.git
-0a6078e7da6d04a388a7db40659c1b7e3f596477 1bf97750bbd089fec21c3ee397fd54a8fd6f29d9 teataeteatae <taeicd@gmail.com> 1778724921 +0000	commit: Prepare MuE repo for cap2 upload by committing current tracked work and ignoring caches/logs
