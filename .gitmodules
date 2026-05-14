@@ -1,0 +1,3 @@
+[submodule "MuE"]
+path = MuE
+url = https://github.com/ncsu-dk-lab/MuE.git
